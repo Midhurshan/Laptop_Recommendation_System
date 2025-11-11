@@ -1,5 +1,5 @@
 % ---------------------------------------------------------
-% Laptop Recommendation System (Sri Lanka Version)
+% Laptop Recommendation System (Sri Lanka Version_free)
 % ---------------------------------------------------------
 
 % laptop(Name, RAM, Storage, GPU, CPU, PriceLKR, Weight, Type, Ref)
